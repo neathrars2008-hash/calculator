@@ -1,8 +1,6 @@
 # Ex.06 JavaScript Calculator
 
-## Date
-
-2026-12-21
+## Date:22-12-2026
 
 ## AIM
 
@@ -49,18 +47,59 @@ calculator/
 - Responsive layout for mobile, tablet and desktop
 
 ## PROGRAM
+```
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111827">
+  <title>JavaScript Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="calculator" aria-label="Calculator">
+    <h1>Calculator</h1>
+    <label class="sr-only" for="display">Calculator display</label>
+    <input id="display" class="display" type="text" value="0" readonly aria-live="polite">
 
-The complete application source is organized into:
+    <div class="keys" aria-label="Calculator buttons">
+      <button class="key key-clear" type="button" data-action="clear">C</button>
+      <button class="key" type="button" data-action="backspace" aria-label="Backspace">&#9003;</button>
+      <button class="key key-number" type="button" data-value="(">(</button>
+      <button class="key key-number" type="button" data-value=")">)</button>
 
-- `index.html` - calculator structure and controls
-- `style.css` - responsive visual design
-- `script.js` - safe expression parsing and calculator behavior
+      <button class="key key-number" type="button" data-value="7">7</button>
+      <button class="key key-number" type="button" data-value="8">8</button>
+      <button class="key key-number" type="button" data-value="9">9</button>
+      <button class="key key-operator" type="button" data-value="/">&#247;</button>
 
-The calculator uses a small recursive-descent parser rather than `eval()` for calculations.
+      <button class="key key-number" type="button" data-value="4">4</button>
+      <button class="key key-number" type="button" data-value="5">5</button>
+      <button class="key key-number" type="button" data-value="6">6</button>
+      <button class="key key-operator" type="button" data-value="*">&#215;</button>
+
+      <button class="key key-number" type="button" data-value="1">1</button>
+      <button class="key key-number" type="button" data-value="2">2</button>
+      <button class="key key-number" type="button" data-value="3">3</button>
+      <button class="key key-operator" type="button" data-value="-">&#8722;</button>
+
+      <button class="key key-number key-zero" type="button" data-value="0">0</button>
+      <button class="key key-number" type="button" data-value=".">.</button>
+      <button class="key key-equals" type="button" data-action="calculate">=</button>
+      <button class="key key-operator" type="button" data-value="+">+</button>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
+```
+
 
 ## OUTPUT
 
-![Completed calculator interface](images/calculator-preview.png)
+<img width="424" height="551" alt="{2F158A4D-8894-4576-9DFE-C59683F43D66}" src="https://github.com/user-attachments/assets/ac44ed0e-e010-4b22-8bb1-20f19d81a627" />
+
 
 ## RESULT
 
