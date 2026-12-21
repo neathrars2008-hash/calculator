@@ -19,33 +19,6 @@ To design and develop a simple calculator using HTML, CSS, and JavaScript to per
 9. Provide a clear button to reset the calculator.
 10. Test the calculator with different arithmetic operations.
 
-## PROJECT STRUCTURE
-
-```text
-calculator/
-├── index.html
-├── style.css
-├── script.js
-├── README.md
-└── images/
-```
-
-## TECHNOLOGIES USED
-
-- HTML5
-- CSS3
-- JavaScript
-
-## FEATURES IMPLEMENTED
-
-- Addition, subtraction, multiplication and division
-- Decimal number calculations
-- Clear and backspace controls
-- Parentheses and operator precedence
-- Division-by-zero and invalid-expression error messages
-- Mouse and keyboard input
-- Responsive layout for mobile, tablet and desktop
-
 ## PROGRAM
 ```
 <!DOCTYPE html>
@@ -105,15 +78,7 @@ calculator/
 
 Thus, a JavaScript-based calculator was successfully designed and developed to perform basic arithmetic operations using HTML, CSS, and JavaScript.
 
-## EXECUTE LOCALLY
 
-From the project folder, start a static server:
-
-```bash
-python -m http.server 8000
-```
-
-Then open `http://localhost:8000/`.
 
 ## GITHUB REPOSITORY
 
