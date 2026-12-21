@@ -80,6 +80,4 @@ Thus, a JavaScript-based calculator was successfully designed and developed to p
 
 
 
-## GITHUB REPOSITORY
 
-https://github.com/neathrars2008-hash/calculator
